@@ -328,5 +328,6 @@ $('f').onsubmit=async e=>{e.preventDefault();const f=$('f'),b=$('sb'),m=$('fs');
  try{await fetch(FORM_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))});f.reset();b.textContent='Sent ✓';m.textContent='Thank you! Your message is on its way and I will reply soon.';setTimeout(()=>{b.textContent='Send';b.disabled=false},4000)}
  catch(err){b.textContent='Send';b.disabled=false;m.textContent='Something went wrong. Please email abhayvarshney24@gmail.com instead.'}};
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9a8aa1eb1024b9f876db8428d8c8c9b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
